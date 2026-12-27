@@ -1,9 +1,9 @@
 <strong>
  
 - <a href="https://yu-2023.github.io/inf/info_EN.html" target="_blank">💞️💞️ EN</a>
-- Comparative analysis of programming in Java, Kotlin, Clojure, Groovy, Scala and Jython.
-- How to Program Java, Kotlin, Clojure, Groovy, Scala and Jython Simultaneously.
-- Integration of Java, Kotlin, Clojure, Groovy, Scala and Jython in one software product.
+- Comparative analysis of programming in Java, Kotlin, Clojure, Groovy, Scala and Jython (2022).
+- How to Program Java, Kotlin, Clojure, Groovy, Scala and Jython Simultaneously (2022).
+- Integration of Java, Kotlin, Clojure, Groovy, Scala and Jython in one software product (2022).
 
 - <a href="https://yu-2023.github.io/inf/info_RU.html" target="_blank">👋👋 RU</a>
 - Сравнительный анализ программирование на Java, Kotlin, Clojure, Groovy, Scala и Jython.
